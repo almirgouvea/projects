@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Data Science Portfolio</title>
+		<title>Data Science &amp; AI Engineering Portfolio</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -22,8 +22,9 @@
 
 							<!-- Header -->
 								<header id="header">
-									<a href="index.html" class="logo"><strong>Data Science </strong>Portfolio</a>
+									<a href="index.html" class="logo"><strong>Data Science &amp; AI Engineering </strong>Portfolio</a>
 									<ul class="icons">
+										<li> <a href="index_portuguese.html" class="icon solid fa-language"><span class="label"> Português</span></a></li>
 										<li> <a href="https://www.linkedin.com/in/almirgouvea" class="icon brands fa-linkedin"><span class="label"> Linkedin</a></li>
 										<li> <a href="mailto:almir.donizette@gmail.com" class="icon solid fa-envelope"><span class="label"> E-mail</a></li>
 									</ul>
@@ -33,10 +34,10 @@
 								<section id="banner">
 									<div class="content">
 										<header>
-											<h1>Hello, welcome to my Data Science project portfolio.</h1>
+											<h1>Hello, welcome to my Data Science and AI Engineering portfolio.</h1>
 										</header>
-										<p>On this page, I demonstrate my skills in solving business problems using Data Science concepts and tools, through projects with public data.</p>
-										<p>Furthermore, I present my professional experiences, skills, tools used, and concepts related to Data Science.</p>
+										<p>On this page, I demonstrate my skills in solving business problems with Data Science and, more recently, AI Engineering: LLM systems built with retrieval, measured evaluation and observability. Every project uses public data.</p>
+										<p>Furthermore, I present my professional experiences, skills, tools used, and concepts related to Data Science and AI Engineering.</p>
 										<p>Feel free to get in touch via the links at the bottom of the page; I would be delighted to speak with you.</p>
 									</div>
 									<span class="image object">
@@ -52,7 +53,7 @@
 
 										<!-- Content -->
 											<h2 id="content">I'm Almir Gouvea</h2>
-											<p>As a Mining Engineer with a Master's degree in Mineral Engineering, I transitioned into the world of data science, where I currently work as a Data Scientist at Total Express.</br></p>
+											<p>As a Mining Engineer with a Master's degree from USP's Polytechnic School, I moved into data science in 2022 and work as a Mid-Level Data Scientist at Total Express, where I built an LLM-powered document review system that is now in production. I am now moving my career toward AI Engineering.</br></p>
 											<p>My primary focus is on applying data-driven solutions to optimize business processes, increase revenue, and effectively reduce operational costs.</p>
 											<p>I thrive in identifying and addressing complex user problems, prioritizing critical business needs, and swiftly adapting to new technologies. This fusion of technical acumen and a relentless drive for personal and professional growth empowers me to bring substantial value to projects.</p>
 									</section>
@@ -64,14 +65,26 @@
 									</header>
 									<div class="features">
 										<article>
+											<span class="icon solid fa-robot"></span>
+											<div class="content">
+												<h2>AI Engineering</h2>
+												<ul>
+													<li><b>RAG:</b> chunking, embeddings, vector, full-text and hybrid search, reranking.</li>
+													<li><b>LLM applications:</b> LangChain chains and tool-using agents, structured output, Claude and open-weight models.</li>
+													<li><b>LLM evaluation:</b> held-out test sets, leakage control, paired tests (McNemar), cost and latency per question.</li>
+													<li><b>Observability and serving:</b> Langfuse tracing, FastAPI, MCP servers, prompt-injection defenses.</li>
+												</ul>
+											</div>
+										</article>
+										<article>
 											<span class="icon solid fa-business-time"></span>
 
 											<div class="content">
 												<h2>Analytical Tools and Data Visualization</h2>
 												<ul>
 													<li><b>Python</b> specialized in data analysis.</li>
-													<li><b>Web scraping</b> com Python.</li>
-													<li><b>Matplotlib<b>, </b>Seaborn</b> e <b>Plotly</b>.</li>
+													<li><b>Web scraping</b> with Python.</li>
+													<li><b>Matplotlib<b>, </b>Seaborn</b> and <b>Plotly</b>.</li>
 
 
 												</ul>
@@ -114,6 +127,18 @@
 												</ul>
 											</div>
 										</article>
+										<article>
+											<span class="icon solid fa-check-circle"></span>
+											<div class="content">
+												<h2>Testing and Delivery</h2>
+												<ul>
+													<li><b>pytest</b> with mocked LLM calls, strict <b>mypy</b> and <b>ruff</b>.</li>
+													<li><b>GitHub Actions</b> CI and <b>GitHub Pages</b>.</li>
+													<li><b>Docker Compose</b> and <b>uv</b>.</li>
+													<li><b>Postgres + pgvector</b> on <b>Supabase</b>.</li>
+												</ul>
+											</div>
+										</article>
 									</div>
 								</section>
 
@@ -123,17 +148,48 @@
 											<h1>Professional Experience</h1>
 										</header>
 
-											<h2 id="content">3+ Completed Data Science Projects</h2>
-											<p>Building data solutions for real-world business problems using public data from Data Science competitions. These projects encompass the entire process from defining the business challenge to deploying the trained algorithm in production, leveraging Cloud Computing tools.</p>
+											<h2 id="content">5 Completed Projects in Data Science and AI Engineering</h2>
+											<p>Building data solutions for real-world business problems using public data from Data Science competitions. These projects encompass the entire process from defining the business challenge to deploying the trained algorithm in production, leveraging Cloud Computing tools. The latest one is an LLM system whose every design choice was measured on a held-out evaluation set.</p>
 
-											<h2 id="content">7+ years in IT with 2+ years as a Data Scientist</h2>
-											<p>I specialize in optimizing data analysis workflows with large datasets using Databricks and PySpark, developing Python applications for Statistics and Machine Learning, creating impactful visualizations and reports with Power BI for non-technical stakeholders, writing efficient SQL queries and procedures, and demonstrating strong proficiency in cloud-based environments, especially Azure.</p>
+											<h2 id="content">11+ years in IT, including 4+ years as a Data Scientist</h2>
+											<p>At Total Express, I built an LLM-powered document review pipeline (Python, Databricks, OpenAI API), now in production, that has evaluated 100+ business requirements documents and returns results within 1 hour, compared with about 4 hours for a manual review; every run records its evaluation metrics and API cost. I also specialize in optimizing data analysis workflows with large datasets using Databricks and PySpark, developing Python applications for Statistics and Machine Learning, creating impactful visualizations and reports with Power BI for non-technical stakeholders, writing efficient SQL queries and procedures, and demonstrating strong proficiency in cloud-based environments, especially Azure. Before that, I spent 6 years supporting production systems at Stefanini, working in English with teams across North America, Europe, Australia and India.</p>
 								 </section>
 
+							<!-- AI Engineering Projects -->
+								<section>
+									<header class="major">
+										<h1>AI Engineering Projects</h1>
+									</header>
+									<div class="posts">
+										<article>
+											<a href="https://almirgouvea.github.io/tariff-classification-rag/" class="image"><img src="images/tariff_rag.png" alt="The demo page of the customs classification assistant" /></a>
+											<h2>Customs classification assistant with RAG and measured evaluation</h2>
+											<p>Given a product description, the assistant suggests the US tariff code and cites the customs rulings that support it. Retrieval over 256 rulings and the tariff schedule raised accuracy at 6 digits from 42% (LLM alone) to 78% on a held-out test set, at $0.0008 per question. Each alternative (hybrid search with reranking, a tool-using agent, open-weight models) was measured against it and left out when it did not significantly improve the result.</p>
+											<h3>The tools used were:</h3>
+											<ul>
+												<li>Python 3.13 and uv.</li>
+												<li>LangChain: a RAG chain and a tool-using agent.</li>
+												<li>Claude Haiku 5.5, and open-weight models through NVIDIA.</li>
+												<li>Voyage and NVIDIA embeddings and rerankers.</li>
+												<li>Postgres + pgvector (Supabase), with full-text and hybrid search.</li>
+												<li>Langfuse tracing: cost, latency and every step.</li>
+												<li>Evaluation: held-out sets, Wilson intervals, McNemar tests.</li>
+												<li>FastAPI on a read-only database role, and an MCP server.</li>
+												<li>pytest, strict mypy, GitHub Actions and GitHub Pages.</li>
+											</ul>
+											<ul class="actions">
+												<li><a href="https://github.com/almirgouvea/tariff-classification-rag" class="button">Learn More</a></li>
+											</ul>
+											<ul class="actions">
+												<li><a href="https://almirgouvea.github.io/tariff-classification-rag/" class="button">Live Demo</a></li>
+											</ul>
+										</article>
+									</div>
+								</section>
 							<!-- Section -->
 								<section>
 									<header class="major">
-										<h1>DataScience Projects</h1>
+										<h1>Data Science Projects</h1>
 									</header>
 									<div class="posts">
 										<article>
